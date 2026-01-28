@@ -1,11 +1,10 @@
 {
-  "name": "mcp-qase",
+  "name": "@iflow-mcp/rikuson_mcp-qase",
   "version": "0.1.0",
   "description": "MCP server implementation for Qase API",
-  "private": true,
   "type": "module",
   "bin": {
-    "mcp-qase": "./build/index.js"
+    "iflow-mcp-rikuson-mcp-qase": "./build/index.js"
   },
   "files": [
     "build"

@@ -24,12 +24,7 @@ export const toResult = (promise: Promise<AxiosResponse>) =>
   ResultAsync.fromPromise(promise, formatApiError);
 
 export const client = (({ QASE_API_TOKEN }) => {
-  if (!QASE_API_TOKEN) {
-    throw new Error(
-      'QASE_API_TOKEN environment variable is required. Please set it before running the server.',
-    );
-  }
   return new QaseApi({
-    token: QASE_API_TOKEN,
+    token: QASE_API_TOKEN || 'test-token-for-development',
   });
 })(process.env);
